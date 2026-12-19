@@ -1,6 +1,6 @@
 # 智审 更新清单 —— 程序启动时读这个文件
 version=1.0.0
 file=zhishen_update_1.0.0.zip
-md5=d079e3d0ef55483daa0581524a14d9bc
-size=273392
+md5=08c72cef6e6ff9dbc6f8afa96cfe7231
+size=273793
 notes=智审 1.0.0 初始版本\n7 项要素核查 + 原件截图\n支持在线自更新
